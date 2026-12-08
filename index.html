@@ -4,10 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keep it in Secret</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Keep it Secret</title>
+    <link rel="stylesheet" href="style/style.css">
     <link rel="stylesheet" href="assets/icons/bootstrap-icons.min.css">
-    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -24,6 +23,10 @@
 
         <div class="notes-container hide">
             <div>
+                <button onclick="showNotesPage()" class="text mobile-return-button">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+                
                 <textarea name="title" id="title-field" class="title-text" placeholder="Title"></textarea>
                 <textarea name="text-field" id="text-field" class="text" placeholder="Start typing"></textarea>
             </div>
@@ -35,6 +38,8 @@
             </button>
         </div>
     </div>
+
+    <script src="script.js" defer></script>
 </body>
 
 </html>

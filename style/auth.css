@@ -1,0 +1,51 @@
+.page-authentication-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, rgb(190, 190, 190),  rgb(19, 19, 19));
+}
+
+.container-inputs {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    height: clamp(180px, 30vw, 1200px);
+    width: clamp(350px, 30vw, 800px);
+    gap: clamp(2px, 14px, 200px);
+    border-radius: 1vw;
+
+    background-color: rgba(20, 18, 18, 0.315);
+    box-shadow: 3px 3px 12px 2px rgb(0, 0, 0, 0.3);
+}
+
+.container-inputs h2 {
+    position: relative;
+    top: 0;
+    color: rgba(15, 12, 12, 0.651);
+    font-size: clamp(1.2rem, 2.5vw, 600px);
+}
+
+.container-inputs input {
+    width: clamp(250px, 24vw, 800px);
+    height: clamp(1.5rem, 6vh, 500px);
+    font-size: 1.5rem;
+}
+
+.container-inputs p, a {
+    font-size: clamp(10px, 1.5rem, 20px);
+    bottom: 0;
+}
+
+.login-button {
+    width: clamp(200px, 15vw, 800px);
+    height: clamp(1.5rem, 6vh, 500px);
+
+    border-radius: clamp(6px, 0.3vw, 40px);
+}
+
+
+.input-title-container {
+    width: clamp(250px, 24vw, 800px);
+}
