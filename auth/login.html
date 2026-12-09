@@ -14,13 +14,26 @@
         <div class="container-inputs">
             <h2 class="title-text">Login</h2>
 
-            <input id="name-input" class="input text" type="text" placeholder="Name">
-            <input id="password-input" class="input text" type="password" placeholder="Password">
+
+            <div class="input-title-container">
+                <h4 class="title-text">Name</h4>
+            </div>
+
+            <input id="name-input" class="input text" type="text" placeholder="Enter your user name">
+
+            <div class="input-title-container">
+                <h4 class="title-text">Password</h4>
+            </div>
+
+            <input id="password-input" class="input text" type="password" placeholder="Enter your password">
 
             <button class="button login-button">Login</button>
-            <p class="text">Don't have an account?
-                <a class="text" href="../auth/signup.html">Sign up</a>
-            </p>
+
+            <div class="switch-page-text-linker">
+                    <p class="text">Already have an account?
+                    <a class="text" href="../auth/signup.html">Sign up</a>
+                </p>
+            </div>
     </div>
 
     <script src="../script.js" defer></script>
